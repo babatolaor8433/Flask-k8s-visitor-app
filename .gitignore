@@ -1,0 +1,11 @@
+_pycache_/
+*.pyc
+.env
+venv/
+.DS_Store
+
+# Ignore all Kubernetes secret files except templates
+*secret*.yaml
+*secret*.yml
+!*.example.yaml
+!*.example.yml
